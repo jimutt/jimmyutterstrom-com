@@ -45,4 +45,4 @@ spov fly --desktop
 
 This opens the session in a separate OpenCode window, with its own settings. When you close it, the work is synced back to your checkout and the sandbox is stopped. The flag also works with `spov attach` and `spov resume`.
 
-The plugin is still experimental, so expect some rough edges.
+The plugin is still experimental: more features are planned, and some areas may still need more polish.
